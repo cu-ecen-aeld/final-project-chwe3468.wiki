@@ -5,7 +5,7 @@ We used Buildroot as our Linux System bring-up tool. Buildroot supports both Ras
 For this project, we used Raspberry Pi 3 B and Raspberry Pi 2 to do distributed computing. The both platforms are supported by [the selected target build system, TODO].
 
 # Open Source Projects
-So far, no other open source project is used. 
+We will be referencing the linux device driver source code for implementing device drivers. [lld3](https://github.com/cu-ecen-5013/ldd3)
 
 # Previous Assignment Content:
 **Assignment 1**:
