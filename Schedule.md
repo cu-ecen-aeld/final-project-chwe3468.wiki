@@ -1,6 +1,6 @@
 This page is a template for final project related scheduling tasks
 
-##Helpful markdown links:
+##Helpful markdown links:##
 [organizing-information-with-tables](https://help.github.com/en/github/writing-on-github/organizing-information-with-tables)
 
 Status Icons
