@@ -36,7 +36,7 @@ We are not using any content from other courses.
 ## Team Members
 Dhruva Koley - client buildroot(?)
 
-Sam Solondz - 
+Sam Solondz - server w display
 
 Chutao Wei - 
 
