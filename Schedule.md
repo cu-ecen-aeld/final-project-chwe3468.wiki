@@ -18,7 +18,7 @@ Please use these status icons for the status column:
 
 | Target Milestone | Status | Owner | Issue Link |
 | ------------- | ------------- | ------------- | ------------- |
-| Sprint 1 | ✔️ | Chutao | [PPi 4 buildroot bring-up](https://github.com/cu-ecen-5013/final-project-chwe3468/issues/1) |
+| Sprint 1 | ❌ | Chutao | [PPi 4 buildroot bring-up](https://github.com/cu-ecen-5013/final-project-chwe3468/issues/1) |
 | Sprint 1 | ✔️ | Dhruva | [PPi 3 buildroot bring-up](https://github.com/cu-ecen-5013/final-project-D-KG5/issues/1) |
 | Sprint 1 | ✔️ | Sam    | [PPi 2 buildroot bring-up](https://github.com/cu-ecen-5013/final-project-SamSolondz/issues/1) |
  			
