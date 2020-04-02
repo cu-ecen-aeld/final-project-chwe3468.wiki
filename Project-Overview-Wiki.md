@@ -1,4 +1,5 @@
 # Project Goals and Motivation
+TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
 
 # Build System
 We used Buildroot as our Linux System bring-up tool.
