@@ -20,5 +20,5 @@ Please use these status icons for the status column:
 | ------------- | ------------- | ------------- | ------------- |
 | Sprint 1 | ❌ | Chutao | [RPi 4 buildroot bring-up](https://github.com/cu-ecen-5013/final-project-chwe3468/issues/1) |
 | Sprint 1 | ✔️ | Dhruva | [RPi 3B buildroot bring-up](https://github.com/cu-ecen-5013/final-project-D-KG5/issues/1) |
-| Sprint 1 | ✔️ | Sam    | [PPi 2 buildroot bring-up](https://github.com/cu-ecen-5013/final-project-SamSolondz/issues/1) |
+| Sprint 1 | ✔️ | Sam    | [RPi 2 buildroot bring-up](https://github.com/cu-ecen-5013/final-project-SamSolondz/issues/1) |
  			
