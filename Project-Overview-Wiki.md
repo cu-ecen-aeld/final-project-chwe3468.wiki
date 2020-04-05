@@ -51,11 +51,11 @@ Logitech C270 is a hot-plug webcam. No driver installation is required. In order
 So far, we don’t have any shared material with the class. However, we plan to share our experience using OpenCV for buildroot. This is still work in progress.
 
 ## OpenCV Installation Guide on your host system (ubuntu):
-Sudo clone the following opencv to /opt:
+Sudo clone the following opencv repository to /opt:
 
 [opencv](https://github.com/opencv/opencv)
 
-Sudo clone the following opencv_contrib to /opt:
+Sudo clone the following opencv_contrib repository  to /opt:
 
 [opencv_contrib](https://github.com/opencv/opencv_contrib)
 ```
