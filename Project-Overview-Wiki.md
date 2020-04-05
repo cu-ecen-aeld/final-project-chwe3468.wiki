@@ -44,7 +44,8 @@ This project will also incorporate additional hardware. The server device will b
 
 [Edimax USB Wireless Adapter](https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/in/wireless_adapters_n150/ew-7811un/)
 
-Logitech C270 is a hot-plug webcam. No driver installation is required. In order to use the image captured from C270, please use /dev/video0 for your application. Recommend using opencv library to interface with your webcam. For example: (simple_capture)[https://github.com/cu-ecen-5013/final-project-chwe3468/tree/master/example/simple_capture]
+Logitech C270 is a hot-plug webcam. No driver installation is required. In order to use the image captured from C270, please use /dev/video0 for your application. Recommend using opencv library to interface with your webcam. For example: (simple_capture)
+[https://github.com/cu-ecen-5013/final-project-chwe3468/tree/master/example/simple_capture]
 
 
 # Shared material
