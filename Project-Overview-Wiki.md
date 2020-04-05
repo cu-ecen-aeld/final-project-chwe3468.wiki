@@ -44,8 +44,7 @@ This project will also incorporate additional hardware. The server device will b
 
 [Edimax USB Wireless Adapter](https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/in/wireless_adapters_n150/ew-7811un/)
 
-Logitech C270 is a hot-plug webcam. No driver installation is required. In order to use the image captured from C270, please use /dev/video0 for your application. Recommend using opencv library to interface with your webcam. For example: 
-(simple_capture)[https://github.com/cu-ecen-5013/final-project-chwe3468/tree/master/example/simple_capture]
+Logitech C270 is a hot-plug webcam. No driver installation is required. In order to use the image captured from C270, please use /dev/video0 for your application. Recommend using opencv library to interface with your webcam. For example: [simple_capture](https://github.com/cu-ecen-5013/final-project-chwe3468/tree/master/example/simple_capture)
 
 
 # Shared material
@@ -53,9 +52,9 @@ So far, we don’t have any shared material with the class. However, we plan to 
 
 ## OpenCV Installation Guide on your host system (ubuntu):
 Sudo clone the following opencv to /opt:
-(opencv)[https://github.com/opencv/opencv]
+[opencv](https://github.com/opencv/opencv)
 Sudo clone the following opencv_contrib to /opt
-(opencv_contrib)[https://github.com/opencv/opencv_contrib]
+[opencv_contrib](https://github.com/opencv/opencv_contrib)
 ```
 cd /opt
 sudo git clone https://github.com/opencv/opencv.git
@@ -96,15 +95,11 @@ Run the following command to verify completion of installation:
 pkg-config --modversion opencv
 ```
 
-Now the system should be able to build opencv on your host machine with additional flags in your makefile. Recommend editing opencv project with C++ (C is obsolete now). For example, please visit the example (simple_capture)[https://github.com/cu-ecen-5013/final-project-chwe3468/tree/master/example/simple_capture]
+Now the system should be able to build opencv on your host machine with additional flags in your makefile. Recommend editing opencv project with C++ (C is obsolete now). For example, please visit the example [simple_capture](https://github.com/cu-ecen-5013/final-project-chwe3468/tree/master/example/simple_capture)
 
 ## Build opencv application with buildroot:
 
 First, make sure you have a display you can attach to your development board. 
-Add package support for graphical user interface:
-```
-pkg-config --modversion opencv
-```
 
 Second, we need to add packages in buildroot to support graphical user interface (hopefully you have a display that you can attach to)
 I followed this guide to make an embedded system image with GUI in buildroot:
