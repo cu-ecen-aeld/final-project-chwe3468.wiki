@@ -44,8 +44,77 @@ This project will also incorporate additional hardware. The server device will b
 
 [Edimax USB Wireless Adapter](https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/in/wireless_adapters_n150/ew-7811un/)
 
+Logitech C270 is a hot-plug webcam. No driver installation is required. In order to use the image captured from C270, please use /dev/video0 for your application. Recommend using opencv library to interface with your webcam. For example: (simple_capture)[https://github.com/cu-ecen-5013/final-project-chwe3468/tree/master/example/simple_capture]
+
+
 # Shared material
 So far, we don’t have any shared material with the class. However, we plan to share our experience using OpenCV for buildroot. This is still work in progress.
+
+## OpenCV Installation Guide on your host system (ubuntu):
+Sudo clone the following opencv to /opt:
+(opencv)[https://github.com/opencv/opencv]
+Sudo clone the following opencv_contrib to /opt
+(opencv_contrib)[https://github.com/opencv/opencv_contrib]
+```
+cd /opt
+sudo git clone https://github.com/opencv/opencv.git
+sudo git clone https://github.com/opencv/opencv_contrib.git
+```
+
+
+Then go to the opencv directory and checkout latest branch (for my case opencv-3.4.9)
+```
+cd /opt/opencv
+git checkout 3.4.9
+mkdir build
+cd build 
+```
+Then go to the opencv_contrib directory and checkout latest branch (for my case opencv-3.4.9)
+```
+cd /opt/opencv_contrib
+git checkout 3.4.9
+mkdir build
+cd build 
+```
+Make sure your opencv and opencv_contrib are the same version.
+
+Now build opencv with the following command (don’t forget to change your opencv version):
+```
+sudo cmake -D BUILD_TIFF=ON -D WITH_CUDA=OFF -D ENABLE_AVX=OFF -D WITH_OPENGL=OFF -D WITH_OPENCL=OFF -D WITH_IPP=OFF -D WITH_TBB=ON -D BUILD_TBB=ON -D WITH_EIGEN=OFF -D WITH_V4L=OFF -D WITH_VTK=OFF -D BUILD_TESTS=OFF -D BUILD_PERF_TESTS=OFF -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D OPENCV_EXTRA_MODULES_PATH=/opt/opencv_contrib-3.4.9/modules /opt/opencv-3.4.9/
+```
+Now make and install opencv with the following command(replace 4 with your host machine CPU core number):
+```
+sudo make -j4
+
+sudo make install
+
+sudo ldconfig
+
+```
+
+Run the following command to verify completion of installation:
+```
+pkg-config --modversion opencv
+
+```
+Now the system should be able to build opencv on your host machine with additional flags in your makefile. Recommend editing opencv project with C++ (C is obsolete now). For example, please visit the example (simple_capture)[https://github.com/cu-ecen-5013/final-project-chwe3468/tree/master/example/simple_capture]
+
+## Build opencv application with buildroot:
+
+First, make sure you have a display you can attach to your development board. 
+Add package support for graphical user interface:
+```
+pkg-config --modversion opencv
+
+```
+
+Second, we need to add packages in buildroot to support graphical user interface (hopefully you have a display that you can attach to)
+I followed this guide to make an embedded system image with GUI in buildroot:
+(DIY Custom Linux OS For the Raspberry Pi Using Buildroot)[https://www.youtube.com/watch?v=84T-P5ye864]
+
+
+Compiling applications with the opencv library in buildroot is pretty much the same. You can add a package in buildroot and build this package by menuconfig. The package should contain your source code and makefile with opencv flags in order for it to build.
+
 
 # Source Organization
 [Project Overview](https://github.com/cu-ecen-5013/final-project-chwe3468/wiki/Project-Overview-Wiki)
