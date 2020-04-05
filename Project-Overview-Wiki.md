@@ -52,8 +52,11 @@ So far, we don’t have any shared material with the class. However, we plan to 
 
 ## OpenCV Installation Guide on your host system (ubuntu):
 Sudo clone the following opencv to /opt:
+
 [opencv](https://github.com/opencv/opencv)
-Sudo clone the following opencv_contrib to /opt
+
+Sudo clone the following opencv_contrib to /opt:
+
 [opencv_contrib](https://github.com/opencv/opencv_contrib)
 ```
 cd /opt
@@ -103,7 +106,7 @@ First, make sure you have a display you can attach to your development board.
 
 Second, we need to add packages in buildroot to support graphical user interface (hopefully you have a display that you can attach to)
 I followed this guide to make an embedded system image with GUI in buildroot:
-(DIY Custom Linux OS For the Raspberry Pi Using Buildroot)[https://www.youtube.com/watch?v=84T-P5ye864]
+[DIY Custom Linux OS For the Raspberry Pi Using Buildroot](https://www.youtube.com/watch?v=84T-P5ye864)
 
 
 Compiling applications with the opencv library in buildroot is pretty much the same. You can add a package in buildroot and build this package by menuconfig. The package should contain your source code and makefile with opencv flags in order for it to build.
