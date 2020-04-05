@@ -52,11 +52,11 @@ So far, we don’t have any shared material with the class. However, we plan to 
 
 [Project Schedule](https://github.com/cu-ecen-5013/final-project-chwe3468/wiki/Schedule)
 
-[Sam Repo](https://github.com/cu-ecen-5013/final-project-SamSolondz)
+[Sam's Repo](https://github.com/cu-ecen-5013/final-project-SamSolondz)
 
-[Chutao Repo](https://github.com/cu-ecen-5013/final-project-chwe3468)
+[Chutao's Repo](https://github.com/cu-ecen-5013/final-project-chwe3468)
 
-[Dhruva Repo](https://github.com/cu-ecen-5013/final-project-D-KG5)
+[Dhruva's Repo](https://github.com/cu-ecen-5013/final-project-D-KG5)
 
 # Group Overview
 ## Team Members
