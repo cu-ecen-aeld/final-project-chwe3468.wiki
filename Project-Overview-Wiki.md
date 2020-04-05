@@ -103,7 +103,6 @@ First, make sure you have a display you can attach to your development board.
 Add package support for graphical user interface:
 ```
 pkg-config --modversion opencv
-
 ```
 
 Second, we need to add packages in buildroot to support graphical user interface (hopefully you have a display that you can attach to)
