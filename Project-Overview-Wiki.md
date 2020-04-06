@@ -5,6 +5,7 @@ We will have a many-to-one star network configuration over TCP sockets. Two sens
 
 The second client device (a Raspberry Pi 4) will interface with a Logitech C270 webcam via USB and receive image data periodically. A process will then shrink down the image and send it to the server device via TCP sockets whenever the inotify interface detects a change in the image file. The server device will display the received data in the order that it is received from the TCP sockets on a screen.
 
+![](https://github.com/cu-ecen-5013/final-project-D-KG5/blob/master/ecen5013_finalproject_diagram.png)
 
 # Build System
 We used Buildroot as our Linux System bring-up tool on each Raspberry Pi.
