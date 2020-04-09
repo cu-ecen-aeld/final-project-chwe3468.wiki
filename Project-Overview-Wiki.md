@@ -124,6 +124,8 @@ Compiling applications with the opencv library in buildroot is pretty much the s
 
 [Dhruva's Repo](https://github.com/cu-ecen-5013/final-project-D-KG5)
 
+[Shared App code Repository](https://github.com/chwe3468/cu-ecen-5013-final-project-shared)
+
 # Group Overview
 ## Team Members
 Dhruva Koley - Client 1 buildroot, temperature sensor interface, TCP socket client
