@@ -1,4 +1,4 @@
-This page is a template for final project related scheduling tasks
+This page is for final project related scheduling tasks
 
 ## Helpful markdown links: 
 [organizing-information-with-tables](https://help.github.com/en/github/writing-on-github/organizing-information-with-tables)
@@ -23,3 +23,4 @@ Please use these status icons for the status column:
 | Sprint 1 | ✔️ | Sam    | [RPi 2B buildroot bring-up](https://github.com/cu-ecen-5013/final-project-SamSolondz/issues/1)  
 | Sprint 1 | ✔️ | Sam    | [RPi 2B WiFi functionality](https://github.com/cu-ecen-5013/final-project-SamSolondz/issues/2)
 | Sprint 2 | ➕ | Sam    | [PiTFT HAT Support](https://github.com/cu-ecen-5013/final-project-SamSolondz/issues/3)
+| Sprint 2 | 🔴 | Dhruva | [Temp sensor interface code](https://github.com/cu-ecen-5013/final-project-D-KG5/issues/2)
