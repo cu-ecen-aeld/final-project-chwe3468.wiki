@@ -45,7 +45,7 @@ This project will also incorporate additional hardware. The server device will b
 
 [Edimax USB Wireless Adapter](https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/in/wireless_adapters_n150/ew-7811un/)
 
-Logitech C270 is a hot-plug webcam. No driver installation is required. In order to use the image captured from C270, please use /dev/video0 for your application. Recommend using opencv library to interface with your webcam. For example: [simple_capture](https://github.com/cu-ecen-5013/final-project-chwe3468/tree/master/example/simple_capture)
+Logitech C270 is a hot-plug webcam. No driver installation is required. However, you would need to switch <M> to <*> in linux-menuconfig to load the module automatically once boot. Or you would have to load it using insmod after boot. In order to use the image captured from C270, please use /dev/video0 (might be different) for your application. Recommend using opencv library to interface with your webcam. For example: [simple_capture](https://github.com/cu-ecen-5013/final-project-chwe3468/tree/master/example/simple_capture)
 
 
 # Shared material
@@ -103,14 +103,19 @@ Now the system should be able to build opencv on your host machine with addition
 
 ## Build opencv application with buildroot:
 
-First, make sure you have a display you can attach to your development board. 
 
-Second, we need to add packages in buildroot to support graphical user interface (hopefully you have a display that you can attach to)
-I followed this guide to make an embedded system image with GUI in buildroot:
-[DIY Custom Linux OS For the Raspberry Pi Using Buildroot](https://www.youtube.com/watch?v=84T-P5ye864)
+'''
+cd buildroot
+make menuconfig
+'''
+In Target Package -> Libraries -> Graphics, enable opencv3 or opencv2. Highly recommand opencv3 if you know C++. Else you can try opencv2. The newest opencv4 is not available in buildroot. 
+Go into the opencv2/3 menu and select sub-options that you want to enable. Which depends on the libraries you use.
 
-
-Compiling applications with the opencv library in buildroot is pretty much the same. You can add a package in buildroot and build this package by menuconfig. The package should contain your source code and makefile with opencv flags in order for it to build.
+Cross Compiling applications with buildroot is the same as other assignment in ECEN5013. However, you would need to add corresponding flag. First you have to add this to you compile option
+'''
+`pkg-config --libs opencv`
+'''
+If you using gcc compiler and opencv3, make sure to add the CCFLAGS -lstdc++. Also add CCFLAGS for opencv submodule you used in your .cpp/c file. For example -lopencv_core -lopencv_flann -lopencv_video.
 
 
 # Source Organization
