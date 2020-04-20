@@ -104,14 +104,15 @@ Now the system should be able to build opencv on your host machine with addition
 ## Build opencv application with buildroot:
 
 
-'''
+```
 cd buildroot
 make menuconfig
-'''
+```
 First we need to enable mesa and use of the software graphic driver(hardware driver just simply won't work for RPi now, due to lack of open-source support on the new GPU VideoCore 6)
 * enable glibc located in Toolchain
 * enable mesa3D located in Target Package -> Graphics libraries and applications -> mesa3D
 * enable swrast(software driver) located in Target Package -> Graphics libraries and applications -> mesa3D -> either Gallium swrast driver/ DRI swrast driver.
+
 Now GTK3 should be available, which is one of the requirement of opencv. The other two are Python 2.6 or higher and ffmpeg.
 * Python 3 located in Target Package -> Interpreter languages -> Python 3.
 * GTK+3.x located in Target Package -> Libraries -> Graphics -> libgtk3
