@@ -33,3 +33,4 @@ Please use these status icons for the status column:
 | Sprint 3 | ✔️ | Sam    | [Framebuffer write application code](https://github.com/chwe3468/cu-ecen-5013-final-project-shared/issues/2)
 | Sprint 3 | ✔️ | Dhruva| [Basic TCP Client code](https://github.com/chwe3468/cu-ecen-5013-final-project-shared/issues/3)
 | Sprint 3 | ➕ | Chutao | [TCP Client code](https://github.com/cu-ecen-5013/final-project-chwe3468/issues/7) |
+| Sprint 3 | ➕ | All    |  [Server/Client Integration](https://github.com/chwe3468/cu-ecen-5013-final-project-shared/issues/4) |
