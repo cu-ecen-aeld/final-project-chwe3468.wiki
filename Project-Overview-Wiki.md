@@ -20,6 +20,8 @@ We will be referencing the linux device driver source code for implementing devi
 
 We will be referencing the OpenCV library for image processing, especially image compression and scaling. [OpenCV](https://opencv.org/)
 
+WiringPi will be used for reading GPIO pins from the server's userview application. [WiringPi] (http://wiringpi.com/)
+
 # Previous Assignment Content
 We will be using the following assignment content:
 1. buildroot bring-up from assignment 4
