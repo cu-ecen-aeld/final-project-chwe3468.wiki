@@ -39,9 +39,8 @@ We will be using the following content for our final project:
 # New Content
 We will be using IPC and process handling via the inotify interface, task schedulers, timers, etc.
 
-This project will also incorporate additional hardware. The server device will be interfacing with an external display, the Adafruit 2.PiTFT 2.2” HAT. The server device will also interface with a Wi-Fi dongle. In the course, we have not worked with drivers for physical hardware. 
+This project will also incorporate additional hardware. The server device will be interfacing with an external display, the Adafruit 2.PiTFT 2.2” HAT. The server device will also interface with a Wi-Fi dongle. In the course, we have not worked with drivers for physical hardware. The PiTFT HAT requires a device tree overlay to be used for the specific LCD screen as a framebuffer, and a SPI char driver to write to the framebuffer.
 
-The PiTFT HAT requires a device tree overlay to be used for the specific LCD screen as a framebuffer, and a SPI char driver to write to the framebuffer.
 [PiTFT HAT](https://www.adafruit.com/product/2315)
 
 [Edimax USB Wireless Adapter](https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/in/wireless_adapters_n150/ew-7811un/)
