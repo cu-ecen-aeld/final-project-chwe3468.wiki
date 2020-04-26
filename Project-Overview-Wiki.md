@@ -5,7 +5,7 @@ We will have a many-to-one star network configuration over TCP sockets. Two sens
 
 The second client device (a Raspberry Pi 4) will interface with a Logitech C270 webcam via USB and receive image data periodically. An user application([aesd-cam-client](https://github.com/chwe3468/cu-ecen-5013-final-project-shared/tree/master/Chutao/aesd-cam-client)) will then shrink down the image from 640x480 to 320x240, since Sam's display is only 320x240. The compressed image then is sent to the Sam's server application([server](https://github.com/chwe3468/cu-ecen-5013-final-project-shared/tree/master/Sam/server)) via TCP sockets. The server device will display the received data in the order that it is received from the TCP sockets on a screen.
 
-![](https://github.com/cu-ecen-5013/final-project-D-KG5/blob/master/ecen5013_finalproject_diagram.png)
+![](https://github.com/cu-ecen-5013/final-project-SamSolondz/blob/master/ecen5013_finalproject_diagram.png)
 
 # Build System
 We used Buildroot as our Linux System bring-up tool on each Raspberry Pi.
