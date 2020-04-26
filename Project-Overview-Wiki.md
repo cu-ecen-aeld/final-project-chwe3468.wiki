@@ -145,7 +145,7 @@ If you using gcc compiler and opencv3, make sure to add the CCFLAGS -lstdc++. Al
 ## Team Members
 Dhruva Koley - Client 1 buildroot, temperature sensor interface, TCP socket client
 
-Sam Solondz - Server buildroot, SPI-controlled display, USB WiFi adapter, TCP socket server
+Sam Solondz - Server buildroot, SPI interfaced LCD display, USB WiFi adapter, TCP socket server
 
 Chutao Wei - Client 2 buildroot, webcam interface, TCP socket client
 
