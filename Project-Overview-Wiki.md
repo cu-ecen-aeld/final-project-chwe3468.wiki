@@ -39,7 +39,9 @@ We will be using the following content for our final project:
 
 
 # New Content
-We will be using IPC and process handling via the inotify interface, task schedulers, timers, etc.
+We will be using IPC and process handling via the inotify interface, timers, etc.
+
+Wireless networking functionality was added to the Raspberry Pi, either via the SoC or through a USB dongle attachment. This required configuration of hardware drivers as well as setting up wpa to connect to managed wireless networks.
 
 This project will also incorporate additional hardware. The server device will be interfacing with an external display, the Adafruit 2.PiTFT 2.2” HAT. The server device will also interface with a Wi-Fi dongle. In the course, we have not worked with drivers for physical hardware. The PiTFT HAT requires a device tree overlay to be used for the specific LCD screen as a framebuffer, and a SPI char driver to write to the framebuffer.
 
