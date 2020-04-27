@@ -16,5 +16,5 @@ The hardest challenges of this project came from interfacing with the LCD screen
 * Extracting PPM file data and mapping it to the LCD screen. 
 
 ## Lessons Learned
-* If you can't find a suitable tool for the task you need, write your own.
+* If you can't find a suitable tool for the task you need, write your own. Depending on what this is, it may even save resources.
 * Don't make assumptions about hardware, i.e. specifications, needed drivers, implementation.
