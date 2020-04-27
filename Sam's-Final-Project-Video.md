@@ -17,4 +17,4 @@ The hardest challenges of this project came from interfacing with the LCD screen
 
 ## Lessons Learned
 * If you can't find a suitable tool for the task you need, write your own.
-* Lesson 2
+* Don't make assumptions about hardware, i.e. specifications, needed drivers, implementation.
