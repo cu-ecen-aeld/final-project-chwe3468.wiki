@@ -1,1 +1,19 @@
+# Overview
+This page provides and overview of Dhruva Koley's contribution to the AESD Final Project.
+
+# Video Outline
 [Demo Video](https://drive.google.com/open?id=1cpVPiDxicAnLgMKQ8H-xiHPd31mz-3vs)
+
+This video demonstrates:
+
+*  
+
+# Challenges
+My most difficult challenges when implementing this project were:
+
+* 
+
+# Lessons Learned
+The most important topics I learned from this project were:
+
+* 
