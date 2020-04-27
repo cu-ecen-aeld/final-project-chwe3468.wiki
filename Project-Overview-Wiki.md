@@ -27,7 +27,6 @@ WiringPi will be used for reading GPIO pins from the server's userview applicati
 We will be using the following assignment content:
 1. buildroot bring-up from assignment 4
 2. aesdsocket application from assignment 5,
-3. aesdchar kernel module from assignment 8.
 
 
 # Previously Discussed Course Content
@@ -36,7 +35,6 @@ We will be using the following content for our final project:
 2. Socket server-client implementations
 3. Multithreading
 4. Timers
-5. Char device drivers
 
 
 # New Content
